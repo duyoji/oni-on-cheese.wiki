@@ -3,6 +3,8 @@
 This application uses socket.io to get user location in real time.
 
 - https://socket.io/docs/
+- sample code(I just played around with.)
+  - https://gist.github.com/duyoji/2ea80b5485112dd8cdcf3ab04ed77a1b
 
 ## Endpoint
 
