@@ -1,3 +1,9 @@
+## Document of Socket.io
+
+This application uses socket.io to get user location in real time.
+
+- https://socket.io/docs/
+
 ## Endpoint
 
 **`/game`**
