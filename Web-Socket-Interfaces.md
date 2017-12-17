@@ -35,7 +35,7 @@ socket.emit('eventType', payload)
     - Payload: None.
   - `createRoom`
     - Note: Create a room and join it.
-    - Payload: None. (Use user's socket.id.)
+    - Payload: None. (In server side, Use user's socket.id.)
   - `joinRoom`
     - Note: Join a specific room.
     - Payload:
