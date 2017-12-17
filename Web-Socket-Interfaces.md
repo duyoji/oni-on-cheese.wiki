@@ -31,12 +31,32 @@ socket.emit('eventType', payload)
 
 - event types
   - `getRooms`
+    - Note: Return room list.
+    - Payload: None.
   - `createRoom`
+    - Note: Create a room and join it.
+    - Payload: None. (Use user's socket.id.)
   - `joinRoom`
+    - Note: Join a specific room.
+    - Payload:
+      - roomId (Required)
+        - type: string
+        - Note: You can choose one room id returned from `getRooms` event.
   - `leaveRoom`
+    - Note: Leave a specific room.
+    - Payload:
+      - roomId (Required)
+        - type: string
+        - Note: Set a joining room id.
+      - userId (Required)
+        - type: string
+        - e.g.: '12345', 'abc238kd' or '#/ufaosdifj9'.
+        - Note:
+          - socket.id, facebook_id and so on. ID should be unique.
+          - User data in redis is deleted by userId.
   - `updateLocation`
     - Note: This event has features of both `create` and `update`. 
-    - payload
+    - Payload
       - id (Required)
         - type: string
         - e.g.: '12345', 'abc238kd' or '#/ufaosdifj9'.
@@ -54,7 +74,16 @@ socket.emit('eventType', payload)
         - e.g.: "{"latitude":1111,"longitude":-1111}"
         - Note: JSON.stringify({latitude: number, longitude: number})
   - `closeGame`
-  - `disconnect` 
+    - Note: Close game and disconnect current socket connection.
+    - Payload:
+      - userId (Required)
+        - type: string
+        - e.g.: '12345', 'abc238kd' or '#/ufaosdifj9'.
+        - Note:
+          - socket.id, facebook_id and so on. ID should be unique.
+          - User data in redis is deleted by userId.
+  - `disconnect`
+    - Note: This event is automatically called when socket is disconnected.
 
 ---
 
