@@ -65,7 +65,7 @@ socket.emit('eventType', payload)
         - type: string
         - e.g.: 'Tsuyoshi Maeda' or 'tsuyoshi_maeda'
         - Note: facebook name, socket.id and so on.
-      - icon_url (Optional)
+      - iconUrl (Optional)
         - type: string
         - e.g.: 'https://example.com/thumbnail.png'
         - Note: This images will be used as a marker on google maps.
