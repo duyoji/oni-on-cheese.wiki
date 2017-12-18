@@ -61,10 +61,10 @@ socket.emit('eventType', payload)
         - type: string
         - e.g.: '12345', 'abc238kd' or '#/ufaosdifj9'.
         - Note: socket.id, facebook_id and so on. ID should be unique.
-      - name (Required)
+      - name (Optional)
         - type: string
         - e.g.: 'Tsuyoshi Maeda' or 'tsuyoshi_maeda'
-        - Note: facebook name, socket.id and so on.
+        - Note: facebook name, socket.id and so on. If you do not put any name, socket.id will be set.
       - iconUrl (Optional)
         - type: string
         - e.g.: 'https://example.com/thumbnail.png'
