@@ -94,9 +94,36 @@ To listen to an event, write following code. (It looks like [addEventListener](h
 socket.on('eventType', callback)
 ```
 
+`result` has `error` or `data`. When there is error, data is undefined, on the other hand, when response is success, error is undefined.
+
 - event types
   - `resultGetRooms`
+    - result:
+      - error
+      - data
+        - rooms: array
   - `resultCreateRoom`
+    - result:
+      - error
+      - data
+        - 'success': string
   - `resultJoinRoom`
+    - result:
+      - error
+      - data
+        - `${socket.id} has joined this room.`: string
   - `resultLeaveRoom`
+    - result:
+      - error
+      - data
+        - `${socket.id} has left this room.`: string
   - `resultUpdateLocation`
+    - result:
+      - error
+      - data: object
+        - id: string
+        - name: string
+        - iconUrl: string
+        - location: object
+          - latitude: number
+          - longitude: number
