@@ -57,10 +57,10 @@ socket.emit('eventType', payload)
   - `updateLocation`
     - Note: This event has features of both `create` and `update`. 
     - Payload
-      - id (Required)
+      - id (Optional)
         - type: string
         - e.g.: '12345', 'abc238kd' or '#/ufaosdifj9'.
-        - Note: socket.id, facebook_id and so on. ID should be unique.
+        - Note: socket.id, facebook_id and so on. ID should be unique. If you don't set id, the server assign socket.id.
       - name (Optional)
         - type: string
         - e.g.: 'Tsuyoshi Maeda' or 'tsuyoshi_maeda'
