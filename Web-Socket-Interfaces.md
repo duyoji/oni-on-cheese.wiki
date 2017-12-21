@@ -73,6 +73,9 @@ socket.emit('eventType', payload)
         - type: string 
         - e.g.: "{"latitude":1111,"longitude":-1111}"
         - Note: JSON.stringify({latitude: number, longitude: number})
+      - roomId (Required)
+        - type: string
+        - Note: Will emit to all users in the same room.
   - `closeGame`
     - Note: Close game and disconnect current socket connection.
     - Payload:
