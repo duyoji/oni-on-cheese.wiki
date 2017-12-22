@@ -70,9 +70,9 @@ socket.emit('eventType', payload)
         - e.g.: 'https://example.com/thumbnail.png'
         - Note: This images will be used as a marker on google maps.
       - location (Required)
-        - type: string 
-        - e.g.: "{"latitude":1111,"longitude":-1111}"
-        - Note: JSON.stringify({latitude: number, longitude: number})
+        - type: object
+        - e.g.: {latitude: 1111, longitude: -1111}
+        - Note: In server, this object is stringified to JSON.
       - roomId (Required)
         - type: string
         - Note: Will emit to all users in the same room.
