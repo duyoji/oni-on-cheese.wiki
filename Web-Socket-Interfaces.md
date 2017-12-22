@@ -119,7 +119,7 @@ socket.on('eventType', callback)
     - result:
       - error
       - data
-        - `${socket.id} has left this room.`: string
+        - `userId`: string
   - `resultUpdateLocation`
     - result:
       - error
